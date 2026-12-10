@@ -2,12 +2,91 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Clip Convert privacy policy</title>
+  <style>
+    :root {
+      --bg: #16161a;
+      --surface: #222228;
+      --raised: #303038;
+      --line: #44444e;
+      --text: #f2f2f4;
+      --muted: #9a9aa6;
+      --accent: #ff8a2a;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font: 16px/1.55 "Segoe UI", sans-serif;
+    }
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 56px 18px 72px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    .mark {
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      background: #1c1c22;
+      border: 1px solid var(--line);
+      display: grid;
+      place-items: center;
+      flex: none;
+    }
+    h1 {
+      margin: 0;
+      font-size: 22px;
+      font-weight: 600;
+    }
+    .sub {
+      margin: 2px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    article {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 22px 22px 6px;
+    }
+    p { margin: 0 0 16px; color: var(--muted); }
+    code {
+      color: var(--text);
+      background: var(--raised);
+      border-radius: 6px;
+      padding: 1px 6px;
+      font-family: "Cascadia Mono", Consolas, monospace;
+      font-size: 0.92em;
+    }
+  </style>
 </head>
 <body>
-  <h1>Clip Convert privacy policy</h1>
-  <p>Clip Convert runs on your PC. It does not create an account, and it does not collect, transmit, or sell personal information.</p>
-  <p>Clips, settings, and history stay on your device. Settings and history are stored in %AppData%\ClipConvert. Converted videos are written to the folder you choose, or next to the original clip.</p>
-  <p>Clip Convert does not send usage data. This policy will be updated if that changes.</p>
+  <main>
+    <header>
+      <div class="mark" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 22 22" fill="none">
+          <path d="M4 11h14M7.5 8.2 4 11l3.5 2.8M14.5 8.2 18 11l-3.5 2.8" stroke="#ff8a2a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div>
+        <h1>Clip Convert</h1>
+        <p class="sub">Privacy policy</p>
+      </div>
+    </header>
+    <article>
+      <p>Clip Convert runs on your PC. It does not create an account, and it does not collect, transmit, or sell personal information.</p>
+      <p>Clips, settings, and history stay on your device. Settings and history are stored in <code>%AppData%\ClipConvert</code>. Converted videos are written to the folder you choose, or next to the original clip.</p>
+      <p>Clip Convert does not send usage data. This policy will be updated if that changes.</p>
+    </article>
+  </main>
 </body>
 </html>
